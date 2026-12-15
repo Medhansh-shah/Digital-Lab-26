@@ -1,0 +1,77 @@
+|DUT
+input_vector[0] => floor_compare:add_instance.requested_floors[0]
+input_vector[1] => floor_compare:add_instance.requested_floors[1]
+input_vector[2] => floor_compare:add_instance.requested_floors[2]
+input_vector[3] => floor_compare:add_instance.requested_floors[3]
+input_vector[4] => floor_compare:add_instance.requested_floors[4]
+input_vector[5] => floor_compare:add_instance.requested_floors[5]
+input_vector[6] => floor_compare:add_instance.requested_floors[6]
+input_vector[7] => floor_compare:add_instance.requested_floors[7]
+input_vector[8] => floor_compare:add_instance.current_floor[0]
+input_vector[9] => floor_compare:add_instance.current_floor[1]
+input_vector[10] => floor_compare:add_instance.current_floor[2]
+input_vector[11] => floor_compare:add_instance.current_floor[3]
+input_vector[12] => floor_compare:add_instance.current_floor[4]
+input_vector[13] => floor_compare:add_instance.current_floor[5]
+input_vector[14] => floor_compare:add_instance.current_floor[6]
+input_vector[15] => floor_compare:add_instance.current_floor[7]
+output_vector[0] << floor_compare:add_instance.here
+output_vector[1] << floor_compare:add_instance.below
+output_vector[2] << floor_compare:add_instance.above
+
+
+|DUT|floor_compare:add_instance
+current_floor[0] => floor[0].IN0
+current_floor[1] => floor[0].IN1
+current_floor[1] => floor[0].DATAA
+current_floor[2] => floor[0].IN1
+current_floor[2] => floor[0].OUTPUTSELECT
+current_floor[2] => floor[1].DATAA
+current_floor[3] => floor[0].IN1
+current_floor[3] => floor[0].OUTPUTSELECT
+current_floor[3] => floor[1].OUTPUTSELECT
+current_floor[4] => floor[0].IN1
+current_floor[4] => floor[0].OUTPUTSELECT
+current_floor[4] => floor[1].OUTPUTSELECT
+current_floor[4] => floor[2].DATAA
+current_floor[5] => floor[0].IN1
+current_floor[5] => floor[0].OUTPUTSELECT
+current_floor[5] => floor[1].OUTPUTSELECT
+current_floor[5] => floor[2].OUTPUTSELECT
+current_floor[6] => floor[0].IN1
+current_floor[6] => floor[0].OUTPUTSELECT
+current_floor[6] => floor[1].OUTPUTSELECT
+current_floor[6] => floor[2].OUTPUTSELECT
+current_floor[7] => floor[0].IN1
+current_floor[7] => floor[0].OUTPUTSELECT
+current_floor[7] => floor[1].OUTPUTSELECT
+current_floor[7] => floor[2].OUTPUTSELECT
+requested_floors[0] => res.OUTPUTSELECT
+requested_floors[0] => res.OUTPUTSELECT
+requested_floors[0] => res.OUTPUTSELECT
+requested_floors[1] => res.OUTPUTSELECT
+requested_floors[1] => res.OUTPUTSELECT
+requested_floors[1] => res.OUTPUTSELECT
+requested_floors[2] => res.OUTPUTSELECT
+requested_floors[2] => res.OUTPUTSELECT
+requested_floors[2] => res.OUTPUTSELECT
+requested_floors[3] => res.OUTPUTSELECT
+requested_floors[3] => res.OUTPUTSELECT
+requested_floors[3] => res.OUTPUTSELECT
+requested_floors[4] => res.OUTPUTSELECT
+requested_floors[4] => res.OUTPUTSELECT
+requested_floors[4] => res.OUTPUTSELECT
+requested_floors[5] => res.OUTPUTSELECT
+requested_floors[5] => res.OUTPUTSELECT
+requested_floors[5] => res.OUTPUTSELECT
+requested_floors[6] => res.OUTPUTSELECT
+requested_floors[6] => res.OUTPUTSELECT
+requested_floors[6] => res.OUTPUTSELECT
+requested_floors[7] => res.OUTPUTSELECT
+requested_floors[7] => res.OUTPUTSELECT
+requested_floors[7] => res.OUTPUTSELECT
+above <= res.DB_MAX_OUTPUT_PORT_TYPE
+below <= res.DB_MAX_OUTPUT_PORT_TYPE
+here <= res.DB_MAX_OUTPUT_PORT_TYPE
+
+

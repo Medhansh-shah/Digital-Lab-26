@@ -1,0 +1,25 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+
+entity elevator is 
+	port ( clk: in std_logic;
+			 rst: in std_logic;	
+			 requested_floor: in std_logic_vector(7 downto 0);
+			 pending_floor_output: out std_logic_vector(7 downto 0);
+			 current_floor_output: out std_logic_vector(7 downto 0);
+			 direction: out std_logic_vector(1 downto 0);
+			 door_open: out std_logic;
+			 motor_up: out std_logic;
+			 motor_down: out std_logic);
+end entity;
+
+architecture fsm of elevator is
+
+	--Declare your signals and components here
+
+begin
+
+	--Write your VHDL description here
+
+end fsm;

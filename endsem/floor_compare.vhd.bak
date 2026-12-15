@@ -1,0 +1,21 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+
+entity floor_compare is
+	port ( current_floor: in std_logic_vector(7 downto 0);
+			 requested_floors: in std_logic_vector(7 downto 0);
+			 above: out std_logic;
+			 below: out std_logic;
+			 here: out std_logic);
+end entity;
+
+architecture comb of floor_compare is
+
+	--Declare your signals and components here
+
+begin
+
+	--Write your VHDL description here
+
+end comb;

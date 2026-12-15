@@ -71,7 +71,6 @@ architecture behave of alu is
 			case S is
 				when "00" => 
 					Y <= Shift(A, B);
-
 				when "01" =>
 					Y <= Gray(A & B);
 				when "10" =>

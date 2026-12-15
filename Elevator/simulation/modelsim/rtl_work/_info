@@ -1,0 +1,170 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/DigitalLab26/Elevator/simulation/modelsim
+Edut
+Z1 w1792659730
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z4 8D:/DigitalLab26/Elevator/DUT.vhdl
+Z5 FD:/DigitalLab26/Elevator/DUT.vhdl
+l0
+L8
+VD;4D9>B?f7a2ZO=XWSEd62
+!s100 bNZYAV[aViYkLjbHha6^E3
+Z6 OV;C;10.5b;63
+31
+Z7 !s110 1793188302
+!i10b 1
+Z8 !s108 1793188302.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|D:/DigitalLab26/Elevator/DUT.vhdl|
+Z10 !s107 D:/DigitalLab26/Elevator/DUT.vhdl|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Adutwrap
+R2
+R3
+DEx4 work 3 dut 0 22 D;4D9>B?f7a2ZO=XWSEd62
+l28
+L13
+VVGILa:O=Lief0DTN?_BWA3
+!s100 9XQC@oi><mz56F_GIHa3S0
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eelevator
+Z13 w1793188120
+Z14 DPx4 ieee 11 numeric_std 0 22 :ASDNFgHXf_ih3J@9F3Ze1
+R2
+R3
+R0
+Z15 8D:/DigitalLab26/Elevator/elevator.vhd
+Z16 FD:/DigitalLab26/Elevator/elevator.vhd
+l0
+L26
+V=21;[^RAEf`:g2XEnfang1
+!s100 LRlZjB9[L9eiHBF8KQQdW1
+R6
+31
+Z17 !s110 1793188301
+!i10b 1
+Z18 !s108 1793188301.000000
+Z19 !s90 -reportprogress|300|-93|-work|work|D:/DigitalLab26/Elevator/elevator.vhd|
+Z20 !s107 D:/DigitalLab26/Elevator/elevator.vhd|
+!i113 1
+R11
+R12
+Afsm
+R14
+R2
+R3
+DEx4 work 8 elevator 0 22 =21;[^RAEf`:g2XEnfang1
+l64
+L38
+VG<OE<[UL^GDQSI]2FJIb^0
+!s100 nJG@fDN]4SO=1iHl5A1Dk3
+R6
+31
+R17
+!i10b 1
+R18
+R19
+R20
+!i113 1
+R11
+R12
+Efloor_compare
+R13
+R14
+R2
+R3
+R0
+R15
+R16
+l0
+L5
+VAaVSXfS1IdZmB5zUGQLlB3
+!s100 ^le@_mDKc47jK4o29onzM3
+R6
+31
+R17
+!i10b 1
+R18
+R19
+R20
+!i113 1
+R11
+R12
+Artl
+R14
+R2
+R3
+DEx4 work 13 floor_compare 0 22 AaVSXfS1IdZmB5zUGQLlB3
+l16
+L15
+Vlf6a<41Em_S>`]l_3SObh3
+!s100 ^2_9eDJi35m52A0_k7;`K3
+R6
+31
+R17
+!i10b 1
+R18
+R19
+R20
+!i113 1
+R11
+R12
+Etestbench
+Z21 w1792659728
+R3
+R2
+R0
+Z22 8D:/DigitalLab26/Elevator/Testbench.vhdl
+Z23 FD:/DigitalLab26/Elevator/Testbench.vhdl
+l0
+L7
+V]iKK_Z9L:G9B:i8c]3eFH0
+!s100 bWf8kl8zb90X@P1m>V^K20
+R6
+31
+Z24 !s110 1793188303
+!i10b 1
+Z25 !s108 1793188303.000000
+Z26 !s90 -reportprogress|300|-93|-work|work|D:/DigitalLab26/Elevator/Testbench.vhdl|
+Z27 !s107 D:/DigitalLab26/Elevator/Testbench.vhdl|
+!i113 1
+R11
+R12
+Abehave
+R3
+R2
+DEx4 work 9 testbench 0 22 ]iKK_Z9L:G9B:i8c]3eFH0
+l69
+L9
+V_QL<B6oEWG<j<;FhP:?c12
+!s100 `E>?[PQ^S:IeanfTLPn@j2
+R6
+31
+R24
+!i10b 1
+R25
+R26
+R27
+!i113 1
+R11
+R12

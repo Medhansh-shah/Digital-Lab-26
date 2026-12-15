@@ -1,0 +1,228 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/DigitalLab26/lab6alt/simulation/modelsim
+Edff_reset
+Z1 w1794149965
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+R0
+Z4 8D:/DigitalLab26/lab6alt/seqgen.vhd
+Z5 FD:/DigitalLab26/lab6alt/seqgen.vhd
+l0
+L31
+VF]Rk33deU0kNZX6LSFPD;2
+!s100 VZ^@=UE`P`0TkXceXBd@92
+Z6 OV;C;10.5b;63
+31
+Z7 !s110 1794150078
+!i10b 1
+Z8 !s108 1794150078.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|D:/DigitalLab26/lab6alt/seqgen.vhd|
+Z10 !s107 D:/DigitalLab26/lab6alt/seqgen.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Abehave
+R2
+R3
+DEx4 work 9 dff_reset 0 22 F]Rk33deU0kNZX6LSFPD;2
+l35
+L34
+V@U?N0o1bnW<UgN6`6:U_42
+!s100 ?M@AlQ[DmRc8Y_Z_7>bmi2
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Edff_set
+R1
+R2
+R3
+R0
+R4
+R5
+l0
+L13
+V536ohR]J2oC9;[9?`=Zgk2
+!s100 aTzW[^EG13W@R_Cf;]WD=0
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Abehave
+R2
+R3
+DEx4 work 7 dff_set 0 22 536ohR]J2oC9;[9?`=Zgk2
+l17
+L16
+VV_9Mg@I@II4:Yjm@F;M=[1
+!s100 e`Ykd21Fcz`dPAo`^E[ma1
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Edut
+Z13 w1794149626
+R2
+R3
+R0
+Z14 8D:/DigitalLab26/lab6alt/DUT.vhdl
+Z15 FD:/DigitalLab26/lab6alt/DUT.vhdl
+l0
+L8
+VJ?bme`[eJ1S?MK`^R]k=;2
+!s100 bR0lkKMnI3U4_2`SX3bH22
+R6
+31
+Z16 !s110 1794150079
+!i10b 1
+Z17 !s108 1794150079.000000
+Z18 !s90 -reportprogress|300|-93|-work|work|D:/DigitalLab26/lab6alt/DUT.vhdl|
+Z19 !s107 D:/DigitalLab26/lab6alt/DUT.vhdl|
+!i113 1
+R11
+R12
+Adutwrap
+R2
+R3
+DEx4 work 3 dut 0 22 J?bme`[eJ1S?MK`^R]k=;2
+l23
+L13
+VmX2S0z`mz1TohQzAof8e?0
+!s100 8mKigjYG6??GcLP`_i9Ba3
+R6
+31
+R16
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R11
+R12
+Pflipflops
+R2
+R3
+R1
+R0
+R4
+R5
+l0
+L3
+V_AdHkCTodXnVYHN3e>V:a0
+!s100 PfO4SW<`S_i^^XV9l5:;j0
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eseqgen
+R1
+Z20 DPx4 work 9 flipflops 0 22 _AdHkCTodXnVYHN3e>V:a0
+R2
+R3
+R0
+R4
+R5
+l0
+L50
+VTOiURgR6j]f9C>b1QmbME3
+!s100 :j0fn0XW7HVcBzW^P66BD0
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Astructural
+R20
+R2
+R3
+DEx4 work 6 seqgen 0 22 TOiURgR6j]f9C>b1QmbME3
+l56
+L53
+V333c8oZ9@bHD@G0nC>odA3
+!s100 ;TMVzNNTNE8`;Em`4_E2J2
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Etestbench
+Z21 w1794149011
+R3
+R2
+R0
+Z22 8D:/DigitalLab26/lab6alt/Testbench.vhdl
+Z23 FD:/DigitalLab26/lab6alt/Testbench.vhdl
+l0
+L7
+V]iKK_Z9L:G9B:i8c]3eFH0
+!s100 bWf8kl8zb90X@P1m>V^K20
+R6
+31
+R16
+!i10b 1
+R17
+Z24 !s90 -reportprogress|300|-93|-work|work|D:/DigitalLab26/lab6alt/Testbench.vhdl|
+Z25 !s107 D:/DigitalLab26/lab6alt/Testbench.vhdl|
+!i113 1
+R11
+R12
+Abehave
+R3
+R2
+DEx4 work 9 testbench 0 22 ]iKK_Z9L:G9B:i8c]3eFH0
+l60
+L10
+VMFTI3KRakcai6hKU4NMP_2
+!s100 aA1LnG:DZm>:P5UDWf6NM1
+R6
+31
+R16
+!i10b 1
+R17
+R24
+R25
+!i113 1
+R11
+R12

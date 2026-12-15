@@ -1,0 +1,550 @@
+Timing Analyzer report for Elevator
+Wed Oct 28 17:20:40 2026
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Fmax Summary
+  6. Setup Summary
+  7. Hold Summary
+  8. Recovery Summary
+  9. Removal Summary
+ 10. Minimum Pulse Width Summary
+ 11. Setup: 'input_vector[9]'
+ 12. Hold: 'input_vector[9]'
+ 13. Setup Transfers
+ 14. Hold Transfers
+ 15. Report TCCS
+ 16. Report RSKM
+ 17. Unconstrained Paths Summary
+ 18. Clock Status Summary
+ 19. Unconstrained Input Ports
+ 20. Unconstrained Output Ports
+ 21. Unconstrained Input Ports
+ 22. Unconstrained Output Ports
+ 23. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++-----------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                     ;
++-----------------------+-----------------------------------------------------+
+; Quartus Prime Version ; Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
+; Timing Analyzer       ; Legacy Timing Analyzer                              ;
+; Revision Name         ; Elevator                                            ;
+; Device Family         ; MAX V                                               ;
+; Device Name           ; 5M1270ZT144C5                                       ;
+; Timing Models         ; Final                                               ;
+; Delay Model           ; Slow Model                                          ;
+; Rise/Fall Delays      ; Unavailable                                         ;
++-----------------------+-----------------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 4           ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
++----------------------------+-------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                                           ;
++-----------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------------------+
+; Clock Name      ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets             ;
++-----------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------------------+
+; input_vector[9] ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { input_vector[9] } ;
++-----------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------------------+
+
+
++-------------------------------------------------------+
+; Fmax Summary                                          ;
++------------+-----------------+-----------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name      ; Note ;
++------------+-----------------+-----------------+------+
+; 107.74 MHz ; 107.74 MHz      ; input_vector[9] ;      ;
++------------+-----------------+-----------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++------------------------------------------+
+; Setup Summary                            ;
++-----------------+--------+---------------+
+; Clock           ; Slack  ; End Point TNS ;
++-----------------+--------+---------------+
+; input_vector[9] ; -8.282 ; -85.706       ;
++-----------------+--------+---------------+
+
+
++-----------------------------------------+
+; Hold Summary                            ;
++-----------------+-------+---------------+
+; Clock           ; Slack ; End Point TNS ;
++-----------------+-------+---------------+
+; input_vector[9] ; 2.116 ; 0.000         ;
++-----------------+-------+---------------+
+
+
+--------------------
+; Recovery Summary ;
+--------------------
+No paths to report.
+
+
+-------------------
+; Removal Summary ;
+-------------------
+No paths to report.
+
+
++------------------------------------------+
+; Minimum Pulse Width Summary              ;
++-----------------+--------+---------------+
+; Clock           ; Slack  ; End Point TNS ;
++-----------------+--------+---------------+
+; input_vector[9] ; -2.289 ; -2.289        ;
++-----------------+--------+---------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Setup: 'input_vector[9]'                                                                                                                                              ;
++--------+----------------------------------------+----------------------------------------+-----------------+-----------------+--------------+------------+------------+
+; Slack  ; From Node                              ; To Node                                ; Launch Clock    ; Latch Clock     ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------------------------------+----------------------------------------+-----------------+-----------------+--------------+------------+------------+
+; -8.282 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.949      ;
+; -8.282 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.949      ;
+; -8.282 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.949      ;
+; -8.282 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.949      ;
+; -8.282 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.949      ;
+; -8.282 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.949      ;
+; -8.282 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.949      ;
+; -8.282 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.949      ;
+; -8.159 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.826      ;
+; -8.159 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.826      ;
+; -8.159 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.826      ;
+; -8.159 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.826      ;
+; -8.159 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.826      ;
+; -8.159 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.826      ;
+; -8.159 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.826      ;
+; -8.159 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.826      ;
+; -7.926 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.593      ;
+; -7.926 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.593      ;
+; -7.926 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.593      ;
+; -7.926 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.593      ;
+; -7.926 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.593      ;
+; -7.926 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.593      ;
+; -7.926 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.593      ;
+; -7.926 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.593      ;
+; -7.836 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.503      ;
+; -7.836 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.503      ;
+; -7.836 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.503      ;
+; -7.836 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.503      ;
+; -7.836 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.503      ;
+; -7.836 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.503      ;
+; -7.836 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.503      ;
+; -7.836 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.503      ;
+; -7.810 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.477      ;
+; -7.810 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.477      ;
+; -7.810 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.477      ;
+; -7.810 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.477      ;
+; -7.810 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.477      ;
+; -7.810 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.477      ;
+; -7.810 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.477      ;
+; -7.810 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.477      ;
+; -7.509 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.176      ;
+; -7.509 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.176      ;
+; -7.509 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.176      ;
+; -7.509 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.176      ;
+; -7.509 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.176      ;
+; -7.509 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.176      ;
+; -7.509 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.176      ;
+; -7.509 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.176      ;
+; -7.434 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.101      ;
+; -7.434 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.101      ;
+; -7.434 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.101      ;
+; -7.434 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.101      ;
+; -7.434 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.101      ;
+; -7.434 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.101      ;
+; -7.434 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.101      ;
+; -7.434 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 8.101      ;
+; -6.619 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 7.286      ;
+; -6.559 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 7.226      ;
+; -6.500 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 7.167      ;
+; -6.417 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 7.084      ;
+; -6.414 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 7.081      ;
+; -6.357 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 7.024      ;
+; -6.354 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 7.021      ;
+; -6.298 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.965      ;
+; -6.295 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.962      ;
+; -6.171 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.838      ;
+; -6.135 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.802      ;
+; -5.936 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.603      ;
+; -5.936 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.603      ;
+; -5.936 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.603      ;
+; -5.936 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.603      ;
+; -5.936 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.603      ;
+; -5.936 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.603      ;
+; -5.936 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.603      ;
+; -5.936 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.603      ;
+; -5.933 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.600      ;
+; -5.930 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.597      ;
+; -5.882 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.549      ;
+; -5.860 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.527      ;
+; -5.860 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.527      ;
+; -5.860 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.527      ;
+; -5.860 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.527      ;
+; -5.860 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.527      ;
+; -5.860 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.527      ;
+; -5.860 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.527      ;
+; -5.860 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.527      ;
+; -5.789 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.456      ;
+; -5.786 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.453      ;
+; -5.754 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.421      ;
+; -5.680 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.347      ;
+; -5.677 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.344      ;
+; -5.356 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.023      ;
+; -5.353 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 6.020      ;
+; -4.621 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 5.288      ;
+; -4.621 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 5.288      ;
+; -4.621 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 5.288      ;
+; -4.621 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 5.288      ;
+; -4.621 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 5.288      ;
+; -4.621 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 5.288      ;
+; -4.621 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 1.000        ; 0.000      ; 5.288      ;
++--------+----------------------------------------+----------------------------------------+-----------------+-----------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Hold: 'input_vector[9]'                                                                                                                                              ;
++-------+----------------------------------------+----------------------------------------+-----------------+-----------------+--------------+------------+------------+
+; Slack ; From Node                              ; To Node                                ; Launch Clock    ; Latch Clock     ; Relationship ; Clock Skew ; Data Delay ;
++-------+----------------------------------------+----------------------------------------+-----------------+-----------------+--------------+------------+------------+
+; 2.116 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.337      ;
+; 2.117 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.338      ;
+; 2.126 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.347      ;
+; 2.126 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.347      ;
+; 2.387 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.608      ;
+; 2.526 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.747      ;
+; 2.528 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.749      ;
+; 2.529 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.750      ;
+; 2.640 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.861      ;
+; 2.665 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.886      ;
+; 2.683 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 2.904      ;
+; 2.833 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.054      ;
+; 2.834 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.055      ;
+; 2.834 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.055      ;
+; 2.840 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.061      ;
+; 2.842 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.063      ;
+; 2.843 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.064      ;
+; 2.844 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.065      ;
+; 2.948 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.169      ;
+; 2.958 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.179      ;
+; 2.958 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.179      ;
+; 3.059 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.280      ;
+; 3.069 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.290      ;
+; 3.069 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.290      ;
+; 3.170 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.391      ;
+; 3.180 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.401      ;
+; 3.217 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.438      ;
+; 3.281 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.502      ;
+; 3.282 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.503      ;
+; 3.360 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.581      ;
+; 3.451 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.672      ;
+; 3.480 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.701      ;
+; 3.523 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.744      ;
+; 3.538 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.759      ;
+; 3.538 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.759      ;
+; 3.538 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.759      ;
+; 3.649 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.870      ;
+; 3.649 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.870      ;
+; 3.649 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.870      ;
+; 3.750 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.971      ;
+; 3.750 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.971      ;
+; 3.750 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 3.971      ;
+; 3.786 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.007      ;
+; 3.786 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.007      ;
+; 3.786 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.007      ;
+; 3.884 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.105      ;
+; 3.952 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.173      ;
+; 4.049 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.270      ;
+; 4.109 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.330      ;
+; 4.114 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.335      ;
+; 4.160 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.381      ;
+; 4.494 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.715      ;
+; 4.494 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.715      ;
+; 4.494 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.715      ;
+; 4.494 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.715      ;
+; 4.494 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.715      ;
+; 4.494 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.715      ;
+; 4.494 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.715      ;
+; 4.494 ; elevator:add_instance|current_state[2] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.715      ;
+; 4.583 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.804      ;
+; 4.583 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.804      ;
+; 4.583 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.804      ;
+; 4.614 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 4.835      ;
+; 4.922 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.143      ;
+; 5.008 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.229      ;
+; 5.067 ; elevator:add_instance|current_state[1] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.288      ;
+; 5.168 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.389      ;
+; 5.326 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.547      ;
+; 5.423 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.644      ;
+; 5.427 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.648      ;
+; 5.509 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.730      ;
+; 5.636 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.857      ;
+; 5.669 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.890      ;
+; 5.747 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_state[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 5.968      ;
+; 5.805 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.026      ;
+; 5.805 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.026      ;
+; 5.805 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.026      ;
+; 5.805 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.026      ;
+; 5.805 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.026      ;
+; 5.805 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.026      ;
+; 5.805 ; elevator:add_instance|current_floor[7] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.026      ;
+; 5.827 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.048      ;
+; 5.928 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.149      ;
+; 5.989 ; elevator:add_instance|current_floor[6] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.210      ;
+; 6.098 ; elevator:add_instance|current_floor[5] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.319      ;
+; 6.137 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.358      ;
+; 6.248 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_state[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.469      ;
+; 6.306 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[7] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.527      ;
+; 6.306 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[0] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.527      ;
+; 6.306 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.527      ;
+; 6.306 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[2] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.527      ;
+; 6.306 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[3] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.527      ;
+; 6.306 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[4] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.527      ;
+; 6.306 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[5] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.527      ;
+; 6.306 ; elevator:add_instance|current_state[0] ; elevator:add_instance|current_floor[6] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.527      ;
+; 6.344 ; elevator:add_instance|current_floor[4] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.565      ;
+; 6.424 ; elevator:add_instance|current_floor[3] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.645      ;
+; 6.502 ; elevator:add_instance|current_floor[2] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 6.723      ;
+; 6.812 ; elevator:add_instance|current_floor[1] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 7.033      ;
+; 6.923 ; elevator:add_instance|current_floor[0] ; elevator:add_instance|current_state[1] ; input_vector[9] ; input_vector[9] ; 0.000        ; 0.000      ; 7.144      ;
++-------+----------------------------------------+----------------------------------------+-----------------+-----------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------+
+; Setup Transfers                                                               ;
++-----------------+-----------------+----------+----------+----------+----------+
+; From Clock      ; To Clock        ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++-----------------+-----------------+----------+----------+----------+----------+
+; input_vector[9] ; input_vector[9] ; 449      ; 0        ; 0        ; 0        ;
++-----------------+-----------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------------------+
+; Hold Transfers                                                                ;
++-----------------+-----------------+----------+----------+----------+----------+
+; From Clock      ; To Clock        ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++-----------------+-----------------+----------+----------+----------+----------+
+; input_vector[9] ; input_vector[9] ; 449      ; 0        ; 0        ; 0        ;
++-----------------+-----------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No non-DPA dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths Summary                    ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 9     ; 9    ;
+; Unconstrained Input Port Paths  ; 115   ; 115  ;
+; Unconstrained Output Ports      ; 21    ; 21   ;
+; Unconstrained Output Port Paths ; 30    ; 30   ;
++---------------------------------+-------+------+
+
+
++--------------------------------------------------------+
+; Clock Status Summary                                   ;
++-----------------+-----------------+------+-------------+
+; Target          ; Clock           ; Type ; Status      ;
++-----------------+-----------------+------+-------------+
+; input_vector[9] ; input_vector[9] ; Base ; Constrained ;
++-----------------+-----------------+------+-------------+
+
+
++--------------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                              ;
++-----------------+--------------------------------------------------------------------------------------+
+; Input Port      ; Comment                                                                              ;
++-----------------+--------------------------------------------------------------------------------------+
+; input_vector[0] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[1] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[2] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[3] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[4] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[5] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[6] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[7] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[8] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-----------------+--------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                                ;
++-------------------+---------------------------------------------------------------------------------------+
+; Output Port       ; Comment                                                                               ;
++-------------------+---------------------------------------------------------------------------------------+
+; output_vector[0]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[1]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[2]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[3]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[4]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[5]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[6]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[7]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[8]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[9]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[10] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[11] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[12] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[13] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[14] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[15] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[16] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[17] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[18] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[19] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[20] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------------+---------------------------------------------------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------+
+; Unconstrained Input Ports                                                                              ;
++-----------------+--------------------------------------------------------------------------------------+
+; Input Port      ; Comment                                                                              ;
++-----------------+--------------------------------------------------------------------------------------+
+; input_vector[0] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[1] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[2] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[3] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[4] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[5] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[6] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[7] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; input_vector[8] ; No input delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-----------------+--------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Unconstrained Output Ports                                                                                ;
++-------------------+---------------------------------------------------------------------------------------+
+; Output Port       ; Comment                                                                               ;
++-------------------+---------------------------------------------------------------------------------------+
+; output_vector[0]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[1]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[2]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[3]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[4]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[5]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[6]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[7]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[8]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[9]  ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[10] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[11] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[12] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[13] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[14] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[15] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[16] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[17] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[18] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[19] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
+; output_vector[20] ; No output delay, min/max delays, false-path exceptions, or max skew assignments found ;
++-------------------+---------------------------------------------------------------------------------------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Processing started: Wed Oct 28 17:20:34 2026
+Info: Command: quartus_sta Elevator -c Elevator
+Info: qsta_default_script.tcl version: #1
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 4 of the 4 processors detected
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'Elevator.sdc'. A Synopsys Design Constraints File is required by the Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name input_vector[9] input_vector[9]
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Can't run Report Timing Closure Recommendations. The current device family is not supported.
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -8.282
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -8.282             -85.706 input_vector[9] 
+Info (332146): Worst-case hold slack is 2.116
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     2.116               0.000 input_vector[9] 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -2.289
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -2.289              -2.289 input_vector[9] 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 3 warnings
+    Info: Peak virtual memory: 4675 megabytes
+    Info: Processing ended: Wed Oct 28 17:20:40 2026
+    Info: Elapsed time: 00:00:06
+    Info: Total CPU time (on all processors): 00:00:05
+
+
